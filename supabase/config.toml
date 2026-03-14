@@ -1,0 +1,31 @@
+project_id = "lfqwfbscfjhrhwlxufqc"
+
+[functions.create_request]
+verify_jwt = true
+
+[functions.list_my_requests]
+verify_jwt = true
+
+[functions.get_request]
+verify_jwt = true
+
+[functions.update_request]
+verify_jwt = true
+
+[functions.delete_request]
+verify_jwt = true
+
+[functions.nearby_providers]
+verify_jwt = true
+
+[functions.nearby_requests]
+verify_jwt = true
+
+[functions.apply_request]
+verify_jwt = true
+
+[functions.update_profile]
+verify_jwt = true
+
+[functions.get_profile]
+verify_jwt = true
